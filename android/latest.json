@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.studypro.student",
-  "version": "1.0.6",
-  "versionCode": 1000006,
-  "apkUrl": "https://github.com/sasinduboy88-ctrl/StudyPro-Releases/releases/download/android-v1.0.6/StudyPro-Android-1.0.6.apk",
-  "sha256": "2E0F0DD103FCAC9D9FA055288833698DD0DE171FC740EC275E69410AAFB533C0",
-  "sizeBytes": 22227415,
-  "notes": "StudyPro Android 1.0.6 public release."
+  "version": "1.1.1",
+  "versionCode": 1001001,
+  "apkUrl": "https://github.com/sasinduboy88-ctrl/StudyPro-Releases/releases/download/android-v1.1.1/StudyPro-Android-1.1.1.apk",
+  "sha256": "C0341B1607B9224A2A00B4CEEFD6D796BCF2AC5540D73FEA43259B8FA79B776B",
+  "sizeBytes": 22703550,
+  "notes": "StudyPro Android 1.1.1 public release."
 }
