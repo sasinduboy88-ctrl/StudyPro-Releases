@@ -1,15 +1,15 @@
 {
-  "version": "1.1.1",
-  "notes": "Signed StudyPro Student Edition for Windows x64. The in-app updater verifies the Tauri signature before installation.",
-  "pub_date": "2026-11-30T10:52:38.236Z",
+  "version": "1.2.0",
+  "notes": "StudyPro Student Edition v1.2.0 for Windows x64. Includes Study Garden focus sessions, pause/resume stopwatch and countdown, personal focus tags and rewards, the Tute Library catalogue and verified offline PDF downloads, plus the v1.1.1 Exam Hub, 3,000-key activation and signed auto-updater. Tute PDF catalogue starts empty until approved, licensed learning PDFs are uploaded to the connected storage bucket. Student notes and focus history stay local.",
+  "pub_date": "2026-12-03T09:56:27.054Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbGhwMEQwelFNN2phU2ZSbWc5MmJ6dFdFYlI2NDVza2tpVGsvdHdSSTlpVjlLc2EzbjVEZ1RXazhpYmZPK0xuYVZLUkxrbjVab1huai94S1VyczhOSVlONjExVmMrb1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM1OTUzCWZpbGU6U3R1ZHlQcm9fMS4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4xClZuVVA5NWlkeERURWFad1RJUGpQb3RxT0luSEg3ZllyVE5lbCs5cmhpZHBiaGVIckRVVGwrQTdBMzZ2WGFoekJ1ZmFWc0NFYkxPRzRtNnJBQkkvQ0R3PT0K",
-      "url": "https://api.github.com/repos/sasinduboy88-ctrl/StudyPro-Releases/releases/assets/812286986"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbGhwMEQwelFNN3Z0ZnVsY2oxQkQzL3poQXRwSkpYbVFBYTV6ZTVERElyMkFzbWN0eDBRSWg3UXRLd3BvYk1YRS9meXBvbzhSVWtMQ0FUT3BPY1o1OEpYcTUxTnk3ZkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkxNzgyCWZpbGU6U3R1ZHlQcm9fMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCmd0QXNiZFNwRHg1TmNvUHA5NkQ4bC8rQTlrYk1GK01mTWR3MmhwU2RJbnRRV3BaNm4wa2lnNCtaRnVQenRDcWlESlF4OUgvUFJWS3lSUmxaR21xN0FRPT0K",
+      "url": "https://api.github.com/repos/sasinduboy88-ctrl/StudyPro-Releases/releases/assets/826574557"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbGhwMEQwelFNN2phU2ZSbWc5MmJ6dFdFYlI2NDVza2tpVGsvdHdSSTlpVjlLc2EzbjVEZ1RXazhpYmZPK0xuYVZLUkxrbjVab1huai94S1VyczhOSVlONjExVmMrb1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM1OTUzCWZpbGU6U3R1ZHlQcm9fMS4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS4xClZuVVA5NWlkeERURWFad1RJUGpQb3RxT0luSEg3ZllyVE5lbCs5cmhpZHBiaGVIckRVVGwrQTdBMzZ2WGFoekJ1ZmFWc0NFYkxPRzRtNnJBQkkvQ0R3PT0K",
-      "url": "https://api.github.com/repos/sasinduboy88-ctrl/StudyPro-Releases/releases/assets/812286986"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbGhwMEQwelFNN3Z0ZnVsY2oxQkQzL3poQXRwSkpYbVFBYTV6ZTVERElyMkFzbWN0eDBRSWg3UXRLd3BvYk1YRS9meXBvbzhSVWtMQ0FUT3BPY1o1OEpYcTUxTnk3ZkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkxNzgyCWZpbGU6U3R1ZHlQcm9fMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCmd0QXNiZFNwRHg1TmNvUHA5NkQ4bC8rQTlrYk1GK01mTWR3MmhwU2RJbnRRV3BaNm4wa2lnNCtaRnVQenRDcWlESlF4OUgvUFJWS3lSUmxaR21xN0FRPT0K",
+      "url": "https://api.github.com/repos/sasinduboy88-ctrl/StudyPro-Releases/releases/assets/826574557"
     }
   }
 }
