@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.studypro.student",
-  "version": "1.1.1",
-  "versionCode": 1001001,
-  "apkUrl": "https://github.com/sasinduboy88-ctrl/StudyPro-Releases/releases/download/android-v1.1.1/StudyPro-Android-1.1.1.apk",
-  "sha256": "C0341B1607B9224A2A00B4CEEFD6D796BCF2AC5540D73FEA43259B8FA79B776B",
-  "sizeBytes": 22703550,
-  "notes": "StudyPro Android 1.1.1 public release."
+  "version": "1.2.0",
+  "versionCode": 1002000,
+  "apkUrl": "https://github.com/sasinduboy88-ctrl/StudyPro-Releases/releases/download/android-v1.2.0/StudyPro-Android-1.2.0.apk",
+  "sha256": "7FB305328453A6A599158F5B8BD8B415F7DB0ED572C435038BD4496937848E52",
+  "sizeBytes": 23403966,
+  "notes": "StudyPro Android 1.2.0 - Study Garden focus sessions, the Tute Library catalogue, and improvements to Exam Hub and study tools."
 }
